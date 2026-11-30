@@ -34,25 +34,25 @@ Developed using Dart and Flutter as a group assignment for the **Mobile App Deve
 
 Displays saved study goals and live statistics, including total planned hours, completed goals, and remaining goals.
 
-![Home Screen](screenshots/home_screen.jpeg)
+![Home Screen](screenshots/Home_screen.jpeg)
 
 ### 2. Add Goal Screen
 
 Allows students to enter a subject name and the number of planned study hours.
 
-![Add Goal Screen](screenshots/add_goal_screen.jpeg)
+![Add Goal Screen](screenshots/Add_Goal_screen.jpeg)
 
 ### 3. Form Validation
 
 Validates user input to ensure that the subject is not empty or numeric-only, and that study hours are valid and greater than zero.
 
-![Form Validation](screenshots/form_validation.jpeg)
+![Form Validation](screenshots/Form_Validation.jpeg)
 
 ### 4. Completed & Persisted Goals
 
 Demonstrates completed study goals distinguished with strike-through text and retained across app restarts via SQLite.
 
-![Completed Goals](screenshots/completed_goals.jpeg)
+![Completed Goals](screenshots/Completed_Goals.jpeg)
 
 ---
 
