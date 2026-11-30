@@ -40,7 +40,7 @@ Displays saved study goals and live statistics, including total planned hours, c
 
 Allows students to enter a subject name and the number of planned study hours.
 
-![Add Goal Screen](screenshots/Add_Goal.jpeg)
+![Add Goal Screen](screenshots/Add_Goal_Screen.jpeg)
 
 ### 3. Form Validation
 
