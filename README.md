@@ -34,13 +34,13 @@ Developed using Dart and Flutter as a group assignment for the **Mobile App Deve
 
 Displays saved study goals and live statistics, including total planned hours, completed goals, and remaining goals.
 
-![Home Screen](screenshots/Home_screen.jpeg)
+![Home Screen](screenshots/Home_Screen.jpeg)
 
 ### 2. Add Goal Screen
 
 Allows students to enter a subject name and the number of planned study hours.
 
-![Add Goal Screen](screenshots/Add_Goal_screen.jpeg)
+![Add Goal Screen](screenshots/Add_Goal.jpeg)
 
 ### 3. Form Validation
 
